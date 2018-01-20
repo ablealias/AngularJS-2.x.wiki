@@ -1,0 +1,1 @@
+Install **nodejs** and **npm**(node package manager) latest version. The command `node -v` in command-line shows the installed nodejs version. The command `npm -v` shows the installed version of npm.
