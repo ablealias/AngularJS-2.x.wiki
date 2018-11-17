@@ -20,4 +20,4 @@ export class QuizComponent{
 }
 ````
 
-We have given an HTML file name in `templateUrl` component property if so need to add a new html file in to the project folder.
+We have given an HTML file name in `templateUrl` component property if so need to add a new HTML file into the project folder with the same file name.
