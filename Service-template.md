@@ -5,11 +5,23 @@ import { HttpClient } from '@angular/common/http'
 
 @Injectable()
 export class ApiService{
+
    constructor(private http: HttpClient) {}
-   postQuestion(question){
-      this.http.post('apiurl',question).subscribe(res => {
-           console.log(res)
-        });
-   }
+
+    // this function will return an HttpResponse Observable
+    postQuestion(question):Observable<HttpResponse<IQuestion>>{        
+       return this.http.post<IQuestion>('http://localhost:5000/api/questions',question,{observe: 'response'})       
+    } 
+
+    // This function return a Question array observable
+    getQuestions():Observable<IQuestion[]> {
+        let apiUrl = 'http://localhost:5000/api/questions';
+        return this.http.get<IQuestion[]>(apiUrl)
+        .pipe(map(res => res));            
+    } 
 }
+````
+finally add this service in to _app.module.ts_ _**providers**_ section
+````
+providers: [ApiService],
 ````
