@@ -25,3 +25,12 @@ finally add this service in to _app.module.ts_ _**providers**_ section
 ````
 providers: [ApiService],
 ````
+## How to consume the Service functions?
+First, import the service into the component where need to consume.
+`import { ApiService } from 'src/services/api.service';`
+
+Then,inject the service into component constructor 
+` constructor(private api:ApiService){}`
+
+finally, call the service functions like,
+`this.api.postQuestion(question).subscribe();`
