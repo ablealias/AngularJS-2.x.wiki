@@ -150,5 +150,7 @@ export class QueueEditComponent implements OnInit{
     </div> 
 </div>
 ````
+_Note: You won't have access to the AlertComponent in the QueueEditComponent until **ngAfterViewInit** is called. So make sure that your saveQueue get called sometime after **ngAfterViewInit**._
 
+[Stackoverflow question](https://stackoverflow.com/questions/54618423/call-component-function-from-another-component-getting-cannot-read-property/54618451#54618451)
 
