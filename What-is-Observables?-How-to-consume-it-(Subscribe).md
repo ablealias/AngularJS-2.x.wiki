@@ -1,16 +1,16 @@
-# Observables
+# Observables 
 
 _**Observables are lazy collections of multiple values over time.**_
 
 **What mean by lazy observables**
 
-You could think of lazy observables as newsletters. For each subscriber a new newsletter is created. They are then only send to those people, and not to anyone else.
+You could think of lazy observables as newsletters. For each subscriber a new newsletter is created. They are then only sent to those people, and not to anyone else.
 
 **Observables can have multiple values over time**
 
-Now if you keep that subscription to the newsletter open, you will get a new one every once and while. The senders decides when you get it but all you have to do just wait until it comes straight to your inbox.
+Now if you keep that subscription to the newsletter open, you will get a new one every once and while. The senders decide when you get it but all you have to do just wait until it comes straight to your inbox.
 
-**How Observables from differece from Promises**
+**How Observables differences from Promises**
 
 If you come from the world of promises this is a key difference as promises always return only one value. Another thing is that observables are cancelable. If you don’t want your newsletter anymore, you unsubscribe. With promises this is different, you can’t cancel a promise. If the promise is handed to you, the process that will produce that promise’s resolution is already underway, and you generally don’t have access to prevent that promise’s resolution from executing.
 
@@ -87,7 +87,7 @@ export class UserList {
     }
 }
 ````
-_**Please note the dollar sign. Using the dollar sign in the name of a variable that is an observable, is considered best practice. This way it’s easy to identify if your variable is an observable or not.**_
+_**Please note the dollar sign. Using the dollar sign in the name of a variable that is observable, is considered best practice. This way it’s easy to identify if your variable is an observable or not.**_
 
 **Manner 2:**
 
@@ -169,3 +169,4 @@ The code inside an observables represents the execution of the observables. On t
 * “_**complete**_”: does not send any value.
 Calls of the next are the most common as they actually deliver the data to it’s subscribers. During observable execution there can be an infinite calls to the observer.next(), however when _**observer.error()**_ or _**observer.complete()**_ is called, the execution stops and no more data will be delivered to the subscribers.
 
+[for more info...](https://rxjs.dev/guide/observable)
